@@ -212,13 +212,6 @@ Rancangan awal tampilan aplikasi untuk empat halaman utama. Mockup ini menjadi a
 
 <sub>✅ Selesai &nbsp;•&nbsp; 🔄 Berjalan &nbsp;•&nbsp; ⬜ Belum dimulai</sub>
 
-**Definisi selesai:**
-- [ ] Semua diagram dan mockup tampil benar di GitHub
-- [ ] Nama aktor, komponen, dan alur konsisten antar diagram
-- [ ] Sudah direview seluruh anggota tim
-- [ ] Disetujui pembimbing
-
-
 <details>
 <summary><b> Diagram tambahan (class, state machine, ERD)</b></summary>
 <br>
