@@ -21,7 +21,7 @@
 
 </div>
 
-## ✨ Ringkasan Sprint 2
+##  Ringkasan Sprint 2
 
 Pada sprint ini kelompok mengumpulkan seluruh pemodelan sistem **TANI-SCAN** sebagai pegangan pengembangan di Sprint 3.
 
@@ -54,10 +54,10 @@ Diagram konteks menampilkan **TANI-SCAN sebagai satu sistem utuh** dan seluruh a
 
 | Entitas eksternal | Data masuk ke sistem | Data keluar dari sistem |
 |-------------------|----------------------|-------------------------|
-| 👤 **Pengguna** | Data login, foto daun | Hasil deteksi, saran penanganan, riwayat scan |
-| 🛠️ **Admin** | Data penyakit, data penanganan, dataset | Laporan penggunaan, performa model |
-| 🌾 **Pakar Pertanian** | Validasi data penyakit dan penanganan | Data penyakit untuk ditinjau |
-| 📚 **Dataset PlantVillage** | Citra daun untuk pelatihan model | - |
+|  **Pengguna** | Data login, foto daun | Hasil deteksi, saran penanganan, riwayat scan |
+|  **Admin** | Data penyakit, data penanganan, dataset | Laporan penggunaan, performa model |
+|  **Pakar Pertanian** | Validasi data penyakit dan penanganan | Data penyakit untuk ditinjau |
+|  **Dataset PlantVillage** | Citra daun untuk pelatihan model | - |
 
 <div align="center"><img src="assets/sec/divider.png" width="100%" alt=""></div>
 
@@ -74,7 +74,7 @@ Dua aktor memakai sistem: **Pengguna** untuk fitur deteksi, dan **Admin** untuk 
 </div>
 
 <details>
-<summary><b>📝 Spesifikasi use case: Deteksi Penyakit</b></summary>
+<summary><b> Spesifikasi use case: Deteksi Penyakit</b></summary>
 <br>
 
 | Elemen | Keterangan |
@@ -158,7 +158,7 @@ Rancangan awal tampilan aplikasi untuk empat halaman utama. Mockup ini menjadi a
 
 <br>
 
-### 🗂️ Rencana halaman
+###  Rencana halaman
 
 | ID | Halaman | Tujuan | Elemen utama | Prioritas |
 |:--:|---------|--------|--------------|:---------:|
@@ -169,7 +169,7 @@ Rancangan awal tampilan aplikasi untuk empat halaman utama. Mockup ini menjadi a
 | M-05 | Login dan Registrasi | Masuk ke akun pengguna | Formulir email dan kata sandi | 🟡 Sedang |
 | M-06 | Dashboard Admin | Mengelola data penyakit dan penanganan | Tabel data, tombol tambah, ubah, hapus | 🟢 Rendah |
 
-### 🎨 Panduan desain
+###  Panduan desain
 
 | Elemen | Pilihan | Keterangan |
 |--------|---------|-----------|
@@ -181,11 +181,11 @@ Rancangan awal tampilan aplikasi untuk empat halaman utama. Mockup ini menjadi a
 
 **Prinsip desain:** sederhana dan mudah dipakai petani, tombol besar yang mudah ditekan, kontras warna jelas, dan hasil deteksi mudah dibaca sekilas.
 
-### 🧭 Alur navigasi
+###  Alur navigasi
 
 **Beranda** → **Unggah dan Scan** → **Hasil Deteksi** → **Riwayat Scan**
 
-### 🚀 Langkah berikutnya
+###  Langkah berikutnya
 
 - [ ] Review mockup bersama tim dan pembimbing
 - [ ] Membuat desain high-fidelity di Figma
@@ -219,7 +219,7 @@ Rancangan awal tampilan aplikasi untuk empat halaman utama. Mockup ini menjadi a
 - [ ] Disetujui pembimbing
 
 <details>
-<summary><b>⚙️ Cara membuat ulang diagram</b></summary>
+<summary><b> Cara membuat ulang diagram</b></summary>
 <br>
 
 Semua gambar di folder `assets` dibuat oleh program `tools/generate_uml.py`. Untuk mengubah isi diagram atau teks mockup, edit file tersebut lalu jalankan:
@@ -253,7 +253,7 @@ Diagram pelengkap yang juga dibuat pada sprint ini.
 
 <div align="center">
 
-### 🌾 TANI-SCAN, teknologi untuk petani Indonesia
+###  TANI-SCAN, teknologi untuk petani Indonesia
 
 <img src="assets/footer-teh.svg" alt="Terima kasih sudah berkunjung" width="100%">
 
