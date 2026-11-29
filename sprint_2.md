@@ -218,19 +218,6 @@ Rancangan awal tampilan aplikasi untuk empat halaman utama. Mockup ini menjadi a
 - [ ] Sudah direview seluruh anggota tim
 - [ ] Disetujui pembimbing
 
-<details>
-<summary><b> Cara membuat ulang diagram</b></summary>
-<br>
-
-Semua gambar di folder `assets` dibuat oleh program `tools/generate_uml.py`. Untuk mengubah isi diagram atau teks mockup, edit file tersebut lalu jalankan:
-
-```bash
-# kebutuhan: Graphviz, Python 3, paket cairosvg, dan font Poppins
-pip install cairosvg
-python tools/generate_uml.py
-```
-
-</details>
 
 <details>
 <summary><b>📎 Diagram tambahan (class, state machine, ERD)</b></summary>
