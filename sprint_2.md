@@ -220,7 +220,7 @@ Rancangan awal tampilan aplikasi untuk empat halaman utama. Mockup ini menjadi a
 
 
 <details>
-<summary><b>📎 Diagram tambahan (class, state machine, ERD)</b></summary>
+<summary><b> Diagram tambahan (class, state machine, ERD)</b></summary>
 <br>
 
 Diagram pelengkap yang juga dibuat pada sprint ini.
