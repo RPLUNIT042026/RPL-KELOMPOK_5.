@@ -253,7 +253,7 @@ Diagram pelengkap yang juga dibuat pada sprint ini.
 
 <div align="center">
 
-### 🌾 TANI-SCAN, teknologi untuk petani Indonesia 🇮🇩
+### 🌾 TANI-SCAN, teknologi untuk petani Indonesia
 
 <img src="assets/footer-teh.svg" alt="Terima kasih sudah berkunjung" width="100%">
 
