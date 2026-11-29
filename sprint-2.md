@@ -1,15 +1,12 @@
 # Sprint 2 – Pemodelan Sistem (UML)
 
-> **Catatan:** Diagram di bawah memakai contoh sistem generik ("Sistem Informasi") dengan aktor **Pengguna** dan **Admin**. Ganti nama aktor, use case, dan alur sesuai proyekmu. Semua diagram memakai Mermaid sehingga otomatis tampil di GitHub.
-
 ## Informasi Sprint
 
 | Item | Isi |
 |---|---|
 | Sprint | 2 |
 | Tujuan | Mengumpulkan pemodelan sistem (UML) |
-| Periode | `isi tanggal mulai` – `isi tanggal selesai` |
-| Tim | `isi nama anggota` |
+| Tim |KELOMPOK 5 |
 
 ## Daftar Tugas
 
@@ -181,9 +178,3 @@ flowchart LR
 **Tautan desain:** `isi link Figma jika sudah ada`
 
 ---
-
-## Catatan Review
-
-- [ ] Diagram sudah sesuai dengan kebutuhan yang dibuat di Sprint 1
-- [ ] Nama aktor dan use case konsisten di semua diagram
-- [ ] Sudah direview oleh anggota tim / dosen pembimbing
