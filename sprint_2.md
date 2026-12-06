@@ -154,6 +154,7 @@ Rancangan awal tampilan aplikasi untuk empat halaman utama. Mockup ini menjadi a
 
 <div align="center">
 <img src="assets/uml/08-mockup.png" alt="Rencana Mockup TANI-SCAN" width="100%">
+<img src="assets/uml/09-mockup.png" alt="Rencana Mockup TANI-SCAN" width="100%">
 </div>
 
 <br>
