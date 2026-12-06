@@ -12,6 +12,8 @@
 
 **Scan Daun, Kenali Penyakit, Selamatkan Panen.**
 
+Tani Scan adalah aplikasi web yang dirancang untuk membantu proses deteksi penyakit tanaman melalui pemindaian daun. Repositori ini menghimpun kode aplikasi web, dokumentasi pengembangan, serta materi pendukung agar seluruh anggota tim dapat berkolaborasi, meninjau perubahan, dan memublikasikan pembaruan secara terstruktur.
+
 <br>
 
 ![Web App](https://img.shields.io/badge/WEB-APP-2ecc71?style=for-the-badge&logo=googlechrome&logoColor=white)
